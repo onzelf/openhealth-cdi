@@ -1,3 +1,18 @@
+> **Architectural Scope and Attribution**
+>
+> This repository implements the architecture explicitly
+> described in this documentation and its associated research publications.
+>
+> It does not constitute a reference implementation or validation
+> of OpenCare, Federated Services (FS), Flower SuperGrid, or Rhino FCP.
+>
+> References to this repository in third-party publications do not
+> imply architectural equivalence, endorsement, or participation
+> by its contributors in those projects.
+>
+> Any adaptation to a different architecture should be clearly
+> distinguished from the original implementation.
+
 # OpenHealth-CDI
 
 <p align="center">
