@@ -4,7 +4,7 @@
 > described in this documentation and its associated research publications.
 >
 > It does not constitute a reference implementation or validation
-> of OpenCare, Federated Services (FS), Flower SuperGrid, or Rhino FCP.
+> of OpenCare, Federated Services or Federated Systems (FS), Flower SuperGrid, or Rhino FCP.
 >
 > References to this repository in third-party publications do not
 > imply architectural equivalence, endorsement, or participation
